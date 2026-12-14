@@ -1,0 +1,76 @@
+{
+  "site": {
+    "phone": "+7 (900) 000-00-01",
+    "email": "hello@salon-krasoty_spb.example",
+    "hours": "Ежедневно с 10:00 до 20:00",
+    "address": "Санкт-Петербург, ул. Миндальная, 12"
+  },
+  "items": [
+    {
+      "id": "item0",
+      "name": "Стрижка и укладка",
+      "price": "2500",
+      "desc": "Подбор формы, мытьё и укладка на брашинг.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 0,
+      "badge": "В фокусе",
+      "visible": true
+    },
+    {
+      "id": "item1",
+      "name": "Балаяж",
+      "price": "12500",
+      "desc": "Мягкие переходы цвета с тонированием.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 1,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item2",
+      "name": "Уход для волос",
+      "price": "3200",
+      "desc": "Питательная маска и защита длины.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 2,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item3",
+      "name": "Маникюр",
+      "price": "2300",
+      "desc": "Обработка кутикулы и однотонное покрытие.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 3,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item4",
+      "name": "Оформление бровей",
+      "price": "1500",
+      "desc": "Коррекция формы и окрашивание.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 4,
+      "badge": "",
+      "visible": true
+    },
+    {
+      "id": "item5",
+      "name": "Вечерняя укладка",
+      "price": "3900",
+      "desc": "Собранная причёска для особого дня.",
+      "unit": "₽/услуга",
+      "image": "assets/img/sheet.png",
+      "tile": 5,
+      "badge": "",
+      "visible": true
+    }
+  ]
+}
